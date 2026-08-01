@@ -1,0 +1,28 @@
+{
+  "name": "ultracode",
+  "description": "Ultra mode for GitHub Copilot CLI.",
+  "owner": {
+    "name": "chcaru"
+  },
+  "plugins": [
+    {
+      "name": "ultracode",
+      "displayName": "ultracode",
+      "description": "Ultra mode for Copilot CLI: maximum reasoning depth with automatic task delegation, modeled on Codex's ReasoningEffort::Ultra and Claude Code's /effort ultracode.",
+      "version": "0.1.0",
+      "author": {
+        "name": "chcaru"
+      },
+      "category": "workflow",
+      "keywords": [
+        "ultra",
+        "reasoning",
+        "orchestration",
+        "delegation",
+        "subagents"
+      ],
+      "source": "./",
+      "homepage": "https://github.com/chcaru/ultracode"
+    }
+  ]
+}

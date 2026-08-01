@@ -1,0 +1,14 @@
+{
+  "name": "ultracode",
+  "description": "Ultra mode for Copilot CLI: maximum reasoning depth with automatic task delegation, modeled on Codex's ReasoningEffort::Ultra.",
+  "version": "0.1.0",
+  "author": {
+    "name": "chcaru"
+  },
+  "license": "MIT",
+  "keywords": ["ultra", "reasoning", "orchestration", "delegation", "subagents"],
+  "agents": "agents/",
+  "skills": "skills/",
+  "commands": "commands/",
+  "hooks": "hooks/hooks.json"
+}
